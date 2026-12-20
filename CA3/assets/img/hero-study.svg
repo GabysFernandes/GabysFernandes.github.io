@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 700">
+<rect width="900" height="700" fill="#29332f"/>
+<g fill="none" stroke="#718276" stroke-width="2">
+<circle cx="450" cy="350" r="260"/><circle cx="450" cy="350" r="205" stroke="#d9b99a" stroke-dasharray="4 12"/>
+<ellipse cx="450" cy="350" rx="330" ry="130" transform="rotate(-32 450 350)"/>
+<ellipse cx="450" cy="350" rx="330" ry="130" transform="rotate(48 450 350)"/>
+</g>
+<path d="M450 120 640 230 640 450 450 560 260 450 260 230Z" fill="#b8c9a9"/>
+<path d="M450 120 450 340 640 450 640 230Z" fill="#9eaf91"/>
+<path d="M450 340 260 230 260 450 450 560Z" fill="#d9b99a"/>
+<path d="M450 340 640 450 450 560 260 450Z" fill="#82977f"/>
+<path d="M450 120 450 340 260 230Z" fill="#d4ddc9" opacity=".8"/>
+<circle cx="710" cy="150" r="13" fill="#d9b99a"/><circle cx="175" cy="500" r="8" fill="#b8c9a9"/>
+<g fill="#e9e9df" font-family="monospace" font-size="15" letter-spacing="3"><text x="54" y="64">IDEAS / STRUCTURE / INTERACTION</text><text x="655" y="650">GF — 2026</text></g>
+</svg>

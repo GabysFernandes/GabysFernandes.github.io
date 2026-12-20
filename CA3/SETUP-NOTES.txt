@@ -1,0 +1,21 @@
+CA2 Web Project – Portfolio
+
+Main folder name: portfolio
+
+Completed in this package:
+- Dark-themed Home, Portfolio, Contact and Privacy pages
+- Google Analytics 4 Measurement ID: G-ST41F5JCFV (Home page)
+- Inspectlet website ID: 1323336460 (Home page)
+- Cookie privacy message on Home with Accept and Reject choices
+- GA4 and Inspectlet are loaded only after the visitor accepts optional analytics cookies
+- Required HTML comment added inside the <head> of every HTML file:
+  <!-- Gabriela Fernandes 79860 -->
+
+Still to configure before final submission:
+1. Replace the Formspree placeholder endpoint in contact/index.html with your own form endpoint.
+2. Add your actual contact email and social profile links if you want them displayed.
+3. Confirm the GitHub Pages site URL and test the published website.
+4. Review the Amazon Store practical project and complete any missing required work.
+5. Check every page and image link after deployment.
+
+The analytics and Inspectlet snippets use the account IDs supplied by Gabriela.
